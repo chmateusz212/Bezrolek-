@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Vertical phone/reel frame -->
+    <path
+        android:pathData="M42,30 L66,30 Q72,30 72,36 L72,72 Q72,78 66,78 L42,78 Q36,78 36,72 L36,36 Q36,30 42,30 Z"
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="4.5"
+        android:fillColor="#00000000" />
+
+    <!-- Play triangle -->
+    <path
+        android:pathData="M49,47 L62,54 L49,61 Z"
+        android:fillColor="#94A3B8" />
+
+    <!-- Halo under slash -->
+    <path
+        android:pathData="M31,77 L77,31"
+        android:strokeColor="#0F172A"
+        android:strokeWidth="11"
+        android:strokeLineCap="round" />
+
+    <!-- Red block slash -->
+    <path
+        android:pathData="M31,77 L77,31"
+        android:strokeColor="#EF4444"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round" />
+</vector>

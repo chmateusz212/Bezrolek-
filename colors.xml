@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F1F5F9</color>
+    <color name="bg_header">#0F172A</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="stroke_card">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_dark">#F8FAFC</color>
+    <color name="text_on_dark_muted">#94A3B8</color>
+    <color name="accent_blue">#2563EB</color>
+    <color name="status_ok_bg">#ECFDF5</color>
+    <color name="status_ok_text">#065F46</color>
+    <color name="status_ok_dot">#10B981</color>
+    <color name="status_warn_bg">#FFFBEB</color>
+    <color name="status_warn_text">#92400E</color>
+    <color name="status_warn_dot">#F59E0B</color>
+    <color name="status_err_bg">#FEF2F2</color>
+    <color name="status_err_text">#991B1B</color>
+    <color name="status_err_dot">#EF4444</color>
+    <color name="ic_launcher_bg">#0F172A</color>
+</resources>

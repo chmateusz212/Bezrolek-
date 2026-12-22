@@ -1,0 +1,40 @@
+BezRolek na Androida — Instrukcja zbudowania i instalacji (.apk)
+===============================================================
+
+Co robi aplikacja:
+- Działa w tle jako Usługa Dostępności (AccessibilityService) ograniczona WYŁĄCZNIE
+  do pakietów YouTube (com.google.android.youtube) i Instagram (com.instagram.android).
+- Gdy otworzysz YouTube Shorts lub Instagram Reels, aplikacja automatycznie przełącza
+  Cię z powrotem na ekran główny albo wykonuje krok Wstecz.
+- NIE ogranicza zwykłych filmów na YouTube, subskrypcji, playlist, komentarzy,
+  zwykłych postów na Instagramie, Stories (relacji), profili ani wiadomości (DM).
+- Nie posiada uprawnienia INTERNET — działa w 100% lokalnie na telefonie.
+
+JAK UZYSKAĆ PLIK .APK (2 sposoby):
+
+SPOSÓB 1 — Android Studio (na komputerze Windows / macOS / Linux):
+1. Rozpakuj archiwum bezrolek-android.zip.
+2. Zainstaluj bezpłatne Android Studio i wybierz "Open" -> wskaż folder bezrolek-android.
+3. Poczekaj chwilę, aż Gradle pobierze zależności.
+4. Podłącz telefon przez USB (z włączonym debugowaniem USB) i kliknij zielony przycisk "Run",
+   ALBO wybierz z menu: Build -> Build Bundle(s) / APK(s) -> Build APK(s), a następnie
+   prześlij wygenerowany plik app-debug.apk na telefon i zainstaluj.
+
+SPOSÓB 2 — Bez instalowania Android Studio (przez darmowe GitHub Actions):
+1. Utwórz nowe repozytorium na GitHubie (może być prywatne) i wgraj rozpakowane pliki
+   z folderu bezrolek-android (włącznie z ukrytym folderem .github/workflows/build-apk.yml).
+2. Wejdź w zakładkę "Actions" w repozytorium -> "Build BezRolek APK" -> "Run workflow".
+3. Po ok. 2-3 minutach w sekcji "Artifacts" pojawi się gotowy do pobrania plik BezRolek-APK.
+4. Rozpakuj go i zainstaluj app-debug.apk na telefonie z Androidem.
+
+PIERWSZE URUCHOMIENIE NA TELEFONIE (Android 13/14/15):
+1. Otwórz aplikację BezRolek i kliknij "Włącz usługę dostępności".
+2. Znajdź na liście "BezRolek — blokada Reels i Shorts" i włącz ją.
+3. Jeśli Android wyświetli komunikat "Ograniczone ustawienie" (normalne dla plików .apk
+   spoza Sklepu Play):
+   - Wróć do aplikacji BezRolek i kliknij "Ustawienia aplikacji"
+   - Kliknij ikonę trzech kropek (⋮) w prawym górnym rogu
+   - Wybierz "Zezwól na ograniczone ustawienia"
+   - Wróć do Usług dostępności i włącz BezRolek.
+4. (Opcjonalnie) W ustawieniach baterii dla BezRolek ustaw "Bez ograniczeń", żeby system
+   nie usypiał usługi w tle.

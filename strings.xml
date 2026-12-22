@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BezRolek</string>
+    <string name="app_subtitle">Blokada YouTube Shorts i Instagram Reels</string>
+    <string name="service_label">BezRolek — blokada Reels i Shorts</string>
+    <string name="accessibility_service_description">Wykrywa otwarcie YouTube Shorts oraz Instagram Reels i automatycznie cofa użytkownika, nie ograniczając zwykłych filmów, postów, Stories ani wiadomości.</string>
+
+    <string name="status_service_off">Usługa dostępności wyłączona — dotknij poniżej, aby włączyć ochronę</string>
+    <string name="status_active">Ochrona aktywna — Shorts i Reels są blokowane</string>
+    <string name="status_paused">Ochrona wstrzymana — przełącz główny wyłącznik, aby wznowić</string>
+
+    <string name="btn_enable_accessibility">Włącz usługę dostępności</string>
+    <string name="btn_open_accessibility">Ustawienia dostępności</string>
+    <string name="btn_app_settings">Ustawienia aplikacji</string>
+
+    <string name="section_blocking">Zasady blokowania</string>
+    <string name="master_title">Ochrona włączona</string>
+    <string name="master_desc">Główny wyłącznik blokady</string>
+
+    <string name="yt_title">Blokuj YouTube Shorts</string>
+    <string name="yt_desc">Zwykłe filmy, subskrypcje, playlisty i komentarze działają normalnie</string>
+
+    <string name="ig_title">Blokuj Instagram Reels (Rolki)</string>
+    <string name="ig_desc">Posty, Stories, profile i wiadomości (DM) pozostają bez ograniczeń</string>
+
+    <string name="toast_title">Komunikat po zablokowaniu</string>
+    <string name="toast_desc">Pokazuj krótki dymek, gdy aplikacja cofnie Cię z rolki</string>
+
+    <string name="section_stats">Statystyki lokalne</string>
+    <string name="stat_yt_label">Zablokowane Shorts</string>
+    <string name="stat_ig_label">Zablokowane Reels</string>
+    <string name="btn_reset_stats">Resetuj licznik</string>
+
+    <string name="section_android13_title">Wskazówka dla Androida 13+</string>
+    <string name="section_android13_body">Jeśli przy włączaniu usługi dostępności pojawi się komunikat „Ograniczone ustawienie” (standard dla aplikacji spoza Google Play): otwórz „Ustawienia aplikacji” poniżej, kliknij trzy kropki (⋮) w prawym górnym rogu i wybierz „Zezwól na ograniczone ustawienia”.</string>
+
+    <string name="privacy_footer">Działa w 100% lokalnie — aplikacja nie posiada nawet uprawnienia do internetu.</string>
+
+    <string name="toast_blocked_yt">BezRolek: zablokowano YouTube Shorts</string>
+    <string name="toast_blocked_ig">BezRolek: zablokowano Instagram Reels</string>
+</resources>
